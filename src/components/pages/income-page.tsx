@@ -574,9 +574,9 @@ export function IncomePage() {
                 </div>
               </CardHeader>
               <CardContent className="relative z-10 pt-0">
-                <p className="text-2xl font-bold tracking-tight text-green-700 dark:text-green-400">
+                <div className="text-2xl font-bold tracking-tight text-green-700 dark:text-green-400">
                   {loading ? <Skeleton className="h-7 w-36" /> : formatCurrency(totalIncomeAll)}
-                </p>
+                </div>
               </CardContent>
             </Card>
           </motion.div>
@@ -597,9 +597,9 @@ export function IncomePage() {
                 </div>
               </CardHeader>
               <CardContent className="relative z-10 pt-0">
-                <p className="text-2xl font-bold tracking-tight text-emerald-700 dark:text-emerald-400">
+                <div className="text-2xl font-bold tracking-tight text-emerald-700 dark:text-emerald-400">
                   {loading ? <Skeleton className="h-7 w-36" /> : formatCurrency(totalIncomeMonth)}
-                </p>
+                </div>
               </CardContent>
             </Card>
           </motion.div>
@@ -620,9 +620,9 @@ export function IncomePage() {
                 </div>
               </CardHeader>
               <CardContent className="relative z-10 pt-0">
-                <p className="text-2xl font-bold tracking-tight text-teal-700 dark:text-teal-400">
+                <div className="text-2xl font-bold tracking-tight text-teal-700 dark:text-teal-400">
                   {loading ? <Skeleton className="h-7 w-16" /> : totalTransactions}
-                </p>
+                </div>
               </CardContent>
             </Card>
           </motion.div>
