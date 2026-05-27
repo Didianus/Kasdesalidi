@@ -120,3 +120,87 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* ─── Auth Background Animations ─────────────────────────────────────── */
+
+@keyframes auth-float-1 {
+  0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+  25% { transform: translate(80px, -60px) rotate(45deg) scale(1.1); }
+  50% { transform: translate(40px, -120px) rotate(90deg) scale(1); }
+  75% { transform: translate(-40px, -60px) rotate(135deg) scale(0.9); }
+}
+
+@keyframes auth-float-2 {
+  0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+  25% { transform: translate(-70px, 50px) rotate(-30deg) scale(1.05); }
+  50% { transform: translate(-30px, 100px) rotate(-60deg) scale(1); }
+  75% { transform: translate(50px, 50px) rotate(-90deg) scale(0.95); }
+}
+
+@keyframes auth-float-3 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(60px, -80px) scale(1.1); }
+  66% { transform: translate(-40px, -40px) scale(0.95); }
+}
+
+@keyframes auth-pulse-glow {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.15); }
+}
+
+@keyframes auth-gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes auth-shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+@keyframes auth-particle-rise {
+  0% { transform: translateY(100vh) scale(0); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(-10vh) scale(1); opacity: 0; }
+}
+
+@keyframes auth-spin-slow {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes auth-morph {
+  0%, 100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+  25% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
+  50% { border-radius: 50% 60% 30% 60% / 30% 60% 70% 40%; }
+  75% { border-radius: 60% 40% 60% 30% / 60% 40% 30% 60%; }
+}
+
+.auth-bg-float-1 { animation: auth-float-1 20s ease-in-out infinite; }
+.auth-bg-float-2 { animation: auth-float-2 25s ease-in-out infinite; }
+.auth-bg-float-3 { animation: auth-float-3 18s ease-in-out infinite; }
+.auth-bg-pulse { animation: auth-pulse-glow 6s ease-in-out infinite; }
+.auth-bg-gradient { 
+  background-size: 400% 400%; 
+  animation: auth-gradient-shift 15s ease infinite; 
+}
+.auth-bg-morph { animation: auth-morph 8s ease-in-out infinite; }
+.auth-bg-spin { animation: auth-spin-slow 30s linear infinite; }
+.auth-bg-spin-reverse { animation: auth-spin-slow 25s linear infinite reverse; }
+
+.auth-shimmer-line {
+  position: relative;
+  overflow: hidden;
+}
+.auth-shimmer-line::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+  animation: auth-shimmer 4s ease-in-out infinite;
+}
